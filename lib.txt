@@ -1,0 +1,68 @@
+BACKEND (django rest framework)
+---
+python -m venv .venv
+source .venv/Scripts/activate
+python -m django startproject tastelocal_backend
+python manage.py startapp tastelocal_app
+
+pip install
+django
+djangorestframework
+mysqlclient
+django-cors-headers
+pillow
+python-dotenv (deleted because never use apikey for backend)
+djangorestframework-simplejwt
+
+cd tastelocal_backend
+python manage.py runserver
+
+test 
+locust
+---
+FRONTEND (react)
+---
+npx create-react-app tastelocal_frontend
+cd tastelocal_frontend
+
+install modules / npm start
+npm audit fix
+
+npm install
+axios
+react-router-dom
+@fortawesome/fontawesome-svg-core
+@fortawesome/react-fontawesome 
+@fortawesome/free-brands-svg-icons 
+@fortawesome/free-solid-svg-icons 
+jwt-decode
+country-list
+use-places-autocomplete @googlemaps/js-api-loader
+@react-google-maps/api
+
+----------
+to do list
+`login/logout 
+`register account
+`input 4 restaurant details + menu items
+`view restaurant lists
+`view restaurant details + menu item
+`searchbar and filter
+`register restaurant
+`business portal
+`edit restaurant profile
+`register menu item
+`booking system (ordered by most recent date) (Settings.py change TIME_ZONE = 'Asia/Singapore')
+`review system 
+`password reset - an alternative is pip install djoser
+`profile edit
+`google map
+`hero banner
+`food experience portlet (static first)
+
+
+
+future implement
+food experience dynamic
+refresh token after register vendor account so they dont get force refresh token by relogging
+number of Review and Rating on Explore Restaurant
